@@ -11,8 +11,8 @@ conditions: "Overcast"
 season: "Late Summer"
 previewVideo: "https://media.ravenorix.com/previews/auke-recreation-area/2026/pack-1.mp4"
 gumroadUrl: "https://ravenorix.gumroad.com/l/ijyudq"
-heroImage: "/images/collections/auke-recreation-area/2026/pack-1-poster.jpeg"
-thumbnail: "/images/collections/auke-recreation-area/2026/pack-1-thumbnail.jpeg"
+heroImage: "/images/collections/auke-recreation-area/2026/pack-1-poster.png"
+thumbnail: "/images/collections/auke-recreation-area/2026/pack-1-thumbnail.png"
 standardPrice: 39.99
 proPrice: 49.98
 ---
